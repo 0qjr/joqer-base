@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joqer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="scene">
+  <video id="anime" muted playsinline preload="auto" aria-hidden="true"></video>
+  <p class="etape">Connexion au serveur</p>
+</div>
+<canvas id="losanges" aria-hidden="true"></canvas>
+<section id="lecteur" class="lecteur" aria-label="Musique" hidden>
+  <span class="ondes" aria-hidden="true"><i></i><i></i><i></i></span>
+  <p class="morceau"><b id="titre"></b><span id="artiste"></span></p>
+  <button id="lecture" type="button" aria-label="Mettre la musique en pause">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path class="icone-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="icone-lire" d="M8 5v14l11-7z"/></svg>
+  </button>
+  <button id="suivante" type="button" aria-label="Musique suivante">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14l9-7zM15.5 5H18v14h-2.5z"/></svg>
+  </button>
+  <input id="volume" type="range" min="0" max="100" aria-label="Volume de la musique">
+</section>
+<main class="chargement">
+  <div class="ligne">
+    <span class="etape">Connexion au serveur</span>
+    <span id="pourcentage" class="pourcentage">0%</span>
+  </div>
+  <div id="barre" class="barre" role="progressbar" aria-label="Chargement" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <div id="remplissage" class="remplissage"></div>
+  </div>
+  <p id="conseil" class="conseil"></p>
+</main>
+<script src="script.js"></script>
+<script src="musiques.js"></script>
+</body>
+</html>

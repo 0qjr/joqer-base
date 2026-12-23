@@ -1,0 +1,37 @@
+# Secrets
+.env
+server-data/secrets.cfg
+server-data/local.cfg
+
+# Binaires et données locales
+/server/
+/.local/
+/server-data/cache/
+/server-data/db/
+/server-data/crashes/
+/server-data/.replxx_history
+txData/
+
+# Photos des joueurs
+server-data/resources/[[]loueur[]]/Joqer_donnees/photos/*
+!server-data/resources/[[]loueur[]]/Joqer_donnees/photos/.gitkeep
+
+# Journal des actions
+server-data/resources/[[]loueur[]]/Joqer_donnees/journal/*
+!server-data/resources/[[]loueur[]]/Joqer_donnees/journal/.gitkeep
+
+# Ressources tierces interdites dans le dépôt
+/server-data/resources/\[maps\]/
+
+# Sauvegardes de la base de données (données des joueurs)
+/sauvegardes/
+
+# Musiques du chargement : titres du commerce, à remplacer avant la location
+/server-data/resources/\[core\]/joqer/loading/musiques/*
+
+# Réglages du panel, propres à chaque serveur
+/server-data/resources/\[core\]/joqer/data/*.json
+/server-data/resources/[[]loueur[]]/Joqer_donnees/schema.json
+
+# Écrit par l'agent du panel : clé Cfx.re et jeton du lien
+/server-data/panel.cfg

@@ -1,0 +1,32 @@
+JoqerConfig.Banque = {
+    MaxAccounts = 5,
+    HistoryPageSize = 20,
+    DaysPerPage = 7,
+    CardItem = 'bank_card',
+    PublicCardItem = 'cb_a_g',
+    BusinessCardItem = 'cb_a_b',
+    CardItemByGroupType = { [2] = 'cb_a_b', [3] = 'cb_a_g', [7] = 'cb_a_b' },
+    CardRequired = true,
+    PinAttempts = 3,
+    PinLockSeconds = 300,
+    DailyWithdraw = { atm = 15000, counter = 50000 },
+    PlaceDistance = 10.0,
+    AtmDistance = 3.0,
+    AtmContextDistance = 33.0,
+    MoneySign = '$',
+    BankTypes = { 'Bank Of Los Santos', 'Bank Of Cayo Perico', 'Nordic Investment Bank', 'Bank of Galapagos', 'Bank of Antigua' },
+    MoneyTypes = { { key = 'dollars', label = '$' }, { key = 'pesos', label = '₽' } },
+    AccountTypes = {
+        { key = 'checking', label = 'Compte courant' },
+        { key = 'fraud', label = 'Compte offshore' },
+        { key = 'saving', label = 'Livret A' },
+        { key = 'savingyoung', label = 'Livret Jeune' },
+        { key = 'savinghousing', label = 'LEP' },
+        { key = 'savingother', label = 'Livret Autre' },
+        { key = 'savinghealth', label = 'Livret Santé' },
+        { key = 'insurance', label = 'Assurance' },
+        { key = 'ddv', label = 'Dépôt à vue' },
+        { key = 'cdt', label = 'Dépôt à terme' }
+    },
+    AtmModels = { [-1352984963] = true, [-870868698] = true, [506770882] = true, [-1126237515] = true, [-1364697528] = true, [-960287005] = true }
+}

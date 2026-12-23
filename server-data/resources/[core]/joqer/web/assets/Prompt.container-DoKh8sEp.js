@@ -1,0 +1,1 @@
+import{t as e}from"./Prompt-Bz04sNL3.js";import{w as t}from"./index-Bk7ziLIp.js";var n=t();function r(){return(0,n.jsx)(e,{})}export{r as default};
